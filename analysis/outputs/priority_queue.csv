@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+PRO027,Product 27,Growth,95.01,50.7,79.5,823531
+PRO018,Product 18,Growth,78.41,55.0,79.3,531059
+PRO013,Product 13,Core,78.34,50.6,82.7,590155
+PRO012,Product 12,Growth,78.14,50.4,80.5,577848
+PRO019,Product 19,Strategic,77.81,52.3,79.9,551527
+PRO002,Product 2,Watch,75.99,49.6,82.1,562530
+PRO007,Product 7,Core,75.12,52.1,82.1,524866
+PRO020,Product 20,Growth,74.98,48.1,79.7,549186
+PRO011,Product 11,Strategic,74.63,54.9,80.7,482629
+PRO016,Product 16,Growth,74.56,55.1,80.0,475861
+PRO024,Product 24,Strategic,73.81,49.9,81.0,520906
+PRO009,Product 9,Strategic,73.18,47.3,79.4,528535
+PRO028,Product 28,Growth,72.84,51.1,81.2,495556
+PRO029,Product 29,Growth,72.74,50.9,81.7,498968
+PRO001,Product 1,Strategic,72.38,53.3,80.5,463647
+PRO015,Product 15,Watch,71.45,52.3,81.0,461789
+PRO010,Product 10,Core,70.19,49.9,79.1,456381
+PRO022,Product 22,Growth,70.10,49.4,80.9,469201
+PRO030,Product 30,Core,70.03,50.6,80.5,454588
+PRO014,Product 14,Growth,69.55,49.7,80.3,454942
+PRO021,Product 21,Watch,69.38,50.4,80.9,449225
+PRO008,Product 8,Strategic,69.32,52.7,82.2,432796
+PRO017,Product 17,Growth,69.27,50.7,79.6,437052
+PRO004,Product 4,Watch,67.66,50.8,80.8,418702
+PRO032,Product 32,Growth,67.20,47.7,81.0,443414

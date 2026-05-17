@@ -1,0 +1,181 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,PRO029,automate,39,5.9,Complete
+ACT0002,PRO008,automate,9,19.5,In Review
+ACT0003,PRO023,validate,10,19.5,Proposed
+ACT0004,PRO022,escalate,27,13.0,In Review
+ACT0005,PRO010,automate,29,16.3,Proposed
+ACT0006,PRO016,prioritize,12,9.7,In Review
+ACT0007,PRO012,monitor,43,3.5,Ready
+ACT0008,PRO011,prioritize,27,13.1,In Review
+ACT0009,PRO007,monitor,39,13.9,Proposed
+ACT0010,PRO016,prioritize,3,6.3,Proposed
+ACT0011,PRO025,prioritize,31,21.4,Proposed
+ACT0012,PRO015,escalate,36,22.7,Ready
+ACT0013,PRO029,automate,4,3.6,Complete
+ACT0014,PRO010,automate,33,21.7,Proposed
+ACT0015,PRO017,validate,11,5.2,Ready
+ACT0016,PRO023,automate,10,7.3,Complete
+ACT0017,PRO022,validate,41,17.0,In Review
+ACT0018,PRO027,validate,11,23.6,Complete
+ACT0019,PRO008,automate,6,22.0,Ready
+ACT0020,PRO015,automate,14,12.5,Proposed
+ACT0021,PRO019,escalate,20,14.8,Proposed
+ACT0022,PRO005,prioritize,6,5.7,Ready
+ACT0023,PRO027,prioritize,37,2.1,Complete
+ACT0024,PRO017,automate,23,10.8,In Review
+ACT0025,PRO013,validate,34,6.5,Ready
+ACT0026,PRO011,automate,39,12.7,Ready
+ACT0027,PRO007,monitor,28,12.9,In Review
+ACT0028,PRO031,escalate,33,8.0,Ready
+ACT0029,PRO006,monitor,37,17.8,Ready
+ACT0030,PRO023,validate,17,3.2,In Review
+ACT0031,PRO019,validate,33,9.9,Proposed
+ACT0032,PRO024,prioritize,9,18.5,In Review
+ACT0033,PRO002,automate,36,6.4,Ready
+ACT0034,PRO009,validate,2,11.2,Complete
+ACT0035,PRO017,escalate,25,2.5,Ready
+ACT0036,PRO029,prioritize,34,11.4,Ready
+ACT0037,PRO023,automate,38,5.9,In Review
+ACT0038,PRO010,validate,28,16.9,Complete
+ACT0039,PRO011,monitor,32,15.9,In Review
+ACT0040,PRO031,prioritize,8,20.5,In Review
+ACT0041,PRO009,automate,19,15.9,Complete
+ACT0042,PRO004,monitor,9,20.5,Ready
+ACT0043,PRO012,monitor,16,6.7,Proposed
+ACT0044,PRO018,escalate,34,2.9,Ready
+ACT0045,PRO020,automate,10,15.2,In Review
+ACT0046,PRO016,monitor,30,5.0,Proposed
+ACT0047,PRO017,validate,37,5.1,Ready
+ACT0048,PRO029,escalate,4,3.2,Ready
+ACT0049,PRO019,monitor,38,3.3,Complete
+ACT0050,PRO011,escalate,24,6.1,In Review
+ACT0051,PRO026,prioritize,38,12.4,Ready
+ACT0052,PRO021,prioritize,42,19.4,In Review
+ACT0053,PRO019,prioritize,24,17.3,Ready
+ACT0054,PRO017,automate,37,8.8,Complete
+ACT0055,PRO024,automate,39,5.1,Ready
+ACT0056,PRO018,automate,7,7.6,In Review
+ACT0057,PRO031,monitor,43,17.0,Complete
+ACT0058,PRO032,validate,10,9.5,Ready
+ACT0059,PRO013,automate,27,3.4,Proposed
+ACT0060,PRO022,prioritize,4,4.6,Proposed
+ACT0061,PRO023,escalate,8,17.3,Complete
+ACT0062,PRO019,monitor,15,18.0,Ready
+ACT0063,PRO025,monitor,40,15.7,Ready
+ACT0064,PRO012,monitor,6,23.7,Complete
+ACT0065,PRO030,escalate,10,16.9,Proposed
+ACT0066,PRO006,validate,32,19.8,Proposed
+ACT0067,PRO025,monitor,40,4.2,Complete
+ACT0068,PRO023,monitor,33,22.9,Proposed
+ACT0069,PRO016,validate,8,4.4,Ready
+ACT0070,PRO031,prioritize,26,13.3,Proposed
+ACT0071,PRO030,monitor,37,23.8,Proposed
+ACT0072,PRO028,automate,41,6.9,Ready
+ACT0073,PRO005,validate,11,20.7,In Review
+ACT0074,PRO008,prioritize,10,22.2,In Review
+ACT0075,PRO018,escalate,22,9.6,Proposed
+ACT0076,PRO006,escalate,4,23.7,Complete
+ACT0077,PRO004,prioritize,44,18.7,Complete
+ACT0078,PRO025,monitor,16,9.9,In Review
+ACT0079,PRO003,validate,5,12.8,Complete
+ACT0080,PRO020,escalate,12,17.4,Proposed
+ACT0081,PRO024,monitor,11,15.7,Ready
+ACT0082,PRO027,automate,20,3.8,Ready
+ACT0083,PRO028,automate,33,19.9,In Review
+ACT0084,PRO015,prioritize,24,14.3,Complete
+ACT0085,PRO022,validate,39,6.2,In Review
+ACT0086,PRO030,prioritize,26,15.0,Complete
+ACT0087,PRO009,prioritize,12,12.6,Proposed
+ACT0088,PRO010,validate,28,19.6,Complete
+ACT0089,PRO030,monitor,32,8.6,Proposed
+ACT0090,PRO026,prioritize,22,5.6,Ready
+ACT0091,PRO016,monitor,15,6.7,In Review
+ACT0092,PRO009,automate,4,3.1,Ready
+ACT0093,PRO015,escalate,24,9.7,Proposed
+ACT0094,PRO012,escalate,7,8.3,In Review
+ACT0095,PRO026,validate,42,13.8,Ready
+ACT0096,PRO014,prioritize,34,23.5,In Review
+ACT0097,PRO016,prioritize,37,17.0,Complete
+ACT0098,PRO027,validate,28,20.9,In Review
+ACT0099,PRO017,prioritize,26,5.5,Ready
+ACT0100,PRO025,monitor,35,20.8,Ready
+ACT0101,PRO011,validate,26,14.7,In Review
+ACT0102,PRO019,escalate,20,12.4,In Review
+ACT0103,PRO030,automate,29,8.8,Proposed
+ACT0104,PRO002,automate,17,19.9,Ready
+ACT0105,PRO018,prioritize,13,22.9,Complete
+ACT0106,PRO031,escalate,19,5.5,In Review
+ACT0107,PRO018,validate,16,7.2,Complete
+ACT0108,PRO022,escalate,29,22.8,Complete
+ACT0109,PRO005,escalate,22,22.5,Complete
+ACT0110,PRO021,automate,27,9.5,Proposed
+ACT0111,PRO005,validate,22,7.4,Complete
+ACT0112,PRO032,validate,38,13.8,In Review
+ACT0113,PRO007,prioritize,33,22.2,In Review
+ACT0114,PRO025,monitor,15,21.5,Ready
+ACT0115,PRO018,prioritize,22,21.0,Ready
+ACT0116,PRO031,validate,31,23.1,In Review
+ACT0117,PRO008,prioritize,6,19.9,In Review
+ACT0118,PRO008,monitor,37,14.5,Ready
+ACT0119,PRO001,monitor,15,4.5,Proposed
+ACT0120,PRO008,monitor,43,6.2,Ready
+ACT0121,PRO011,automate,5,13.6,Ready
+ACT0122,PRO023,escalate,21,7.9,In Review
+ACT0123,PRO004,validate,31,23.0,In Review
+ACT0124,PRO021,monitor,17,21.1,Proposed
+ACT0125,PRO003,validate,33,22.0,In Review
+ACT0126,PRO014,automate,8,17.4,Proposed
+ACT0127,PRO018,monitor,33,9.1,Ready
+ACT0128,PRO027,prioritize,7,9.4,In Review
+ACT0129,PRO013,monitor,36,18.2,Proposed
+ACT0130,PRO026,validate,33,15.2,Complete
+ACT0131,PRO015,validate,14,11.1,Complete
+ACT0132,PRO032,prioritize,24,6.6,Ready
+ACT0133,PRO025,monitor,32,11.6,Ready
+ACT0134,PRO006,prioritize,20,14.2,In Review
+ACT0135,PRO004,monitor,6,3.5,Proposed
+ACT0136,PRO030,prioritize,24,8.1,Proposed
+ACT0137,PRO012,automate,12,15.9,Ready
+ACT0138,PRO017,automate,15,23.0,Proposed
+ACT0139,PRO028,automate,4,11.6,Proposed
+ACT0140,PRO001,validate,13,21.0,Complete
+ACT0141,PRO023,validate,30,17.5,Proposed
+ACT0142,PRO025,validate,35,18.3,In Review
+ACT0143,PRO032,monitor,34,8.4,Complete
+ACT0144,PRO004,validate,10,22.1,Ready
+ACT0145,PRO023,monitor,17,22.8,In Review
+ACT0146,PRO008,prioritize,15,22.9,In Review
+ACT0147,PRO024,automate,13,15.6,Proposed
+ACT0148,PRO012,automate,21,11.7,Proposed
+ACT0149,PRO017,prioritize,13,2.3,Complete
+ACT0150,PRO002,monitor,6,6.3,In Review
+ACT0151,PRO015,escalate,9,11.5,Complete
+ACT0152,PRO008,monitor,35,4.6,Proposed
+ACT0153,PRO012,escalate,40,19.5,Ready
+ACT0154,PRO024,escalate,42,15.2,Proposed
+ACT0155,PRO006,prioritize,26,21.1,In Review
+ACT0156,PRO012,validate,18,5.4,Ready
+ACT0157,PRO019,monitor,23,19.9,Complete
+ACT0158,PRO013,validate,8,20.1,Ready
+ACT0159,PRO012,automate,14,2.6,Ready
+ACT0160,PRO014,escalate,11,16.9,Complete
+ACT0161,PRO029,prioritize,21,20.0,Proposed
+ACT0162,PRO006,monitor,36,6.5,Complete
+ACT0163,PRO006,automate,7,5.5,Ready
+ACT0164,PRO013,escalate,39,9.3,Complete
+ACT0165,PRO008,validate,28,7.1,Complete
+ACT0166,PRO018,monitor,35,5.5,Ready
+ACT0167,PRO011,validate,37,4.1,Proposed
+ACT0168,PRO012,escalate,44,19.7,Proposed
+ACT0169,PRO018,monitor,30,14.0,Proposed
+ACT0170,PRO008,validate,28,8.9,In Review
+ACT0171,PRO010,automate,28,3.6,Proposed
+ACT0172,PRO029,validate,22,11.7,Ready
+ACT0173,PRO011,prioritize,25,21.1,In Review
+ACT0174,PRO010,prioritize,28,4.6,Proposed
+ACT0175,PRO019,prioritize,32,9.4,Ready
+ACT0176,PRO002,monitor,25,6.8,Ready
+ACT0177,PRO019,automate,15,5.5,Complete
+ACT0178,PRO029,prioritize,14,18.8,Proposed
+ACT0179,PRO004,validate,29,5.5,In Review
+ACT0180,PRO004,monitor,10,17.4,Complete

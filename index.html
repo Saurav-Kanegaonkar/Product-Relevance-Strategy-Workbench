@@ -5,48 +5,120 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Product Relevance Strategy Workbench</title>
   <link rel="stylesheet" href="src/styles.css">
-<style>:root{--bg:#f7f3ea;--accent:#7c3f16;--ink:#20160f}</style></head>
+</head>
 <body>
-  <main class="shell">
-    <header class="hero">
-      <p>design-commerce product strategy</p>
-      <h1>Product Relevance Strategy Workbench</h1>
-      <span>Decision artifact for design-commerce product strategy: source-style data, ranked analysis, and recommendations built around product-level operating signals.</span>
-    </header>
-    <section class="metrics">
-      <article><small>Source rows</small><strong>4.2K+</strong><em>modeled</em></article>
-      <article><small>Risk queue</small><strong>25</strong><em>ranked</em></article>
-      <article><small>Prep saved</small><strong>6 hrs</strong><em>weekly</em></article>
-      <article><small>Decision lanes</small><strong>3</strong><em>ready</em></article>
-    </section>
-    <section class="grid">
-      <article class="panel">
-        <p class="kicker">Analytical queue</p>
-        <h2>Highest priority product signals</h2>
-        <table>
-          <thead><tr><th>Signal</th><th>Owner</th><th>Metric</th><th>Action</th></tr></thead>
-          <tbody>
-            <tr><td>Coverage risk</td><td>Ops</td><td>High</td><td>Escalate before review</td></tr>
-            <tr><td>Metric variance</td><td>Analytics</td><td>Watch</td><td>Validate source definition</td></tr>
-            <tr><td>Growth pocket</td><td>Business</td><td>Strong</td><td>Prioritize next sprint</td></tr>
-          </tbody>
-        </table>
-      </article>
-      <article class="panel memo">
-        <p class="kicker">Executive finding</p>
-        <h2>What the data says</h2>
-        <p>The strongest recommendations appear when performance, operational readiness, and measurement quality overlap.</p>
-        <p>The project turns repeated stakeholder questions into a ranked operating queue instead of another static KPI page.</p>
-      </article>
-    </section>
-    <section class="panel">
-      <p class="kicker">Recommendations</p>
-      <div class="recs">
-        <article><b>1</b><span>Prioritize high-value segments where risk and opportunity overlap.</span></article>
-        <article><b>2</b><span>Use source checks before scaling the recommendation into recurring reporting.</span></article>
-        <article><b>3</b><span>Convert the ranked queue into a stakeholder-ready operating digest.</span></article>
+  <main class="app-shell">
+    <aside class="side-panel" aria-label="Workbench navigation">
+      <div class="brand-mark">
+        <span>PR</span>
       </div>
+      <div>
+        <p class="eyebrow">Design-commerce analytics</p>
+        <h1>Product Relevance Strategy Workbench</h1>
+      </div>
+      <nav class="tab-list" aria-label="Dashboard sections">
+        <button class="tab-button is-active" type="button" data-target="pulse">Executive pulse</button>
+        <button class="tab-button" type="button" data-target="queue">Acceleration queue</button>
+        <button class="tab-button" type="button" data-target="trust">Data trust</button>
+      </nav>
+      <section class="brief-card">
+        <p class="eyebrow">Operating question</p>
+        <p>Which products deserve action because relevance, demand, availability, and data trust are no longer moving together?</p>
+      </section>
+    </aside>
+
+    <section class="content-area">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Portfolio source of truth</p>
+          <h2 id="page-title">Executive pulse</h2>
+        </div>
+        <div class="status-pill">
+          <span></span>
+          <strong>Modeled weekly business review</strong>
+        </div>
+      </header>
+
+      <section class="surface is-visible" id="pulse" aria-labelledby="pulse-heading">
+        <div class="surface-heading">
+          <div>
+            <p class="eyebrow">Surface 1</p>
+            <h3 id="pulse-heading">Product portfolio health</h3>
+          </div>
+          <p>Modeled sales, sample, engagement, and product-readiness signals rolled into an executive view.</p>
+        </div>
+        <div class="metric-grid" id="metric-grid"></div>
+        <div class="analysis-grid">
+          <article class="panel wide-panel">
+            <div class="panel-title">
+              <h4>Relevance by category</h4>
+              <span>Average score</span>
+            </div>
+            <div class="bar-list" id="category-bars"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-title">
+              <h4>Decision lane mix</h4>
+              <span>Top 15 queue</span>
+            </div>
+            <div class="lane-list" id="lane-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="surface" id="queue" aria-labelledby="queue-heading">
+        <div class="surface-heading">
+          <div>
+            <p class="eyebrow">Surface 2</p>
+            <h3 id="queue-heading">Revenue acceleration queue</h3>
+          </div>
+          <p>A transparent scoring model ranks opportunities and routes each one to a practical business action.</p>
+        </div>
+        <div class="queue-layout">
+          <article class="panel queue-panel">
+            <div class="panel-title">
+              <h4>Priority products</h4>
+              <span>Ranked model output</span>
+            </div>
+            <div class="queue-table" id="priority-table"></div>
+          </article>
+          <article class="panel memo-panel">
+            <div class="panel-title">
+              <h4>Action memo</h4>
+              <span>Stakeholder ready</span>
+            </div>
+            <div id="action-memo"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="surface" id="trust" aria-labelledby="trust-heading">
+        <div class="surface-heading">
+          <div>
+            <p class="eyebrow">Surface 3</p>
+            <h3 id="trust-heading">Data trust and AI brief</h3>
+          </div>
+          <p>Data ownership view for the source systems and fields that need cleanup before executive reporting scales.</p>
+        </div>
+        <div class="trust-layout">
+          <article class="panel">
+            <div class="panel-title">
+              <h4>Source-system readiness</h4>
+              <span>Open issue load</span>
+            </div>
+            <div id="quality-list"></div>
+          </article>
+          <article class="panel wide-panel">
+            <div class="panel-title">
+              <h4>Generated insight brief</h4>
+              <span>For weekly leadership update</span>
+            </div>
+            <div class="brief-output" id="insight-brief"></div>
+          </article>
+        </div>
+      </section>
     </section>
   </main>
+  <script src="src/app.js" type="module"></script>
 </body>
 </html>

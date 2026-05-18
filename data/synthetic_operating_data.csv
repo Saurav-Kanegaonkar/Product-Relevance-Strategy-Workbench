@@ -1,5 +1,6 @@
-signal,owner,status,finding,risk
-"Primary signal","Business","Fresh","Strong opportunity","High"
-"Quality check","Analytics","Watch","Definition gap","High"
-"Workflow","Operations","Fresh","Automation candidate","Medium"
-"Readout","Leadership","Fresh","No issue","Low"
+dataset,row_count,grain
+product_catalog,48,product
+sales_daily,5760,product-day
+touchpoint_events,420,event
+data_quality_incidents,160,incident
+recommended_actions,48,product-action

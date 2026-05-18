@@ -1,26 +1,16 @@
-entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
-PRO027,Product 27,Growth,95.01,50.7,79.5,823531
-PRO018,Product 18,Growth,78.41,55.0,79.3,531059
-PRO013,Product 13,Core,78.34,50.6,82.7,590155
-PRO012,Product 12,Growth,78.14,50.4,80.5,577848
-PRO019,Product 19,Strategic,77.81,52.3,79.9,551527
-PRO002,Product 2,Watch,75.99,49.6,82.1,562530
-PRO007,Product 7,Core,75.12,52.1,82.1,524866
-PRO020,Product 20,Growth,74.98,48.1,79.7,549186
-PRO011,Product 11,Strategic,74.63,54.9,80.7,482629
-PRO016,Product 16,Growth,74.56,55.1,80.0,475861
-PRO024,Product 24,Strategic,73.81,49.9,81.0,520906
-PRO009,Product 9,Strategic,73.18,47.3,79.4,528535
-PRO028,Product 28,Growth,72.84,51.1,81.2,495556
-PRO029,Product 29,Growth,72.74,50.9,81.7,498968
-PRO001,Product 1,Strategic,72.38,53.3,80.5,463647
-PRO015,Product 15,Watch,71.45,52.3,81.0,461789
-PRO010,Product 10,Core,70.19,49.9,79.1,456381
-PRO022,Product 22,Growth,70.10,49.4,80.9,469201
-PRO030,Product 30,Core,70.03,50.6,80.5,454588
-PRO014,Product 14,Growth,69.55,49.7,80.3,454942
-PRO021,Product 21,Watch,69.38,50.4,80.9,449225
-PRO008,Product 8,Strategic,69.32,52.7,82.2,432796
-PRO017,Product 17,Growth,69.27,50.7,79.6,437052
-PRO004,Product 4,Watch,67.66,50.8,80.8,418702
-PRO032,Product 32,Growth,67.20,47.7,81.0,443414
+rank,product_id,product_name,brand,category,region,touchpoint,relevance_score,trust_score,revenue_120d,revenue_growth_pct,conversion_rate,sample_to_order_rate,engagement_score,inventory_readiness,open_quality_issues,estimated_pipeline_value,expected_lift_pct,effort_hours,decision_lane,recommendation,owner
+1,PRD034,Botanical Study Paint 34,Studio Paint,Paint,Southwest,Sales rep,63.3,92.3,573704.53,27.1,0.0027,0.1226,68.8,93.9,1,80908.22,11.7,31,Improve conversion,"Tighten sample follow-up and sales enablement for high-interest, low-order traffic.",Sales
+2,PRD019,Contract Essentials Wallpaper 19,Editorial Shop,Wallpaper,West,Sample library,62.8,91.2,742833.23,22.9,0.0022,0.0988,79.6,92.2,1,65559.64,16.8,39,Scale demand,Increase showroom and digital merchandising for a high-relevance product family.,Showroom Ops
+3,PRD048,Contract Essentials Rug 48,Editorial Shop,Rug,Southeast,Trade showroom,61.2,100.0,834676.99,20.9,0.0021,0.0898,61.8,88.5,0,122300.54,11.4,8,Fix data trust,Resolve source mismatches before this product enters recurring executive reporting.,Merchandising
+4,PRD031,Pattern House Fabric 31,Studio Paint,Fabric,Southwest,Sales rep,59.7,100.0,879883.49,8.3,0.0019,0.0887,88.0,75.5,0,185517.9,16.3,34,Improve conversion,"Tighten sample follow-up and sales enablement for high-interest, low-order traffic.",Merchandising
+5,PRD029,Studio Neutrals Furniture 29,Modern Wallcovering,Furniture,West,Sample library,59.5,84.3,977138.65,13.1,0.0018,0.0807,65.1,98.0,2,283217.93,17.3,14,Protect availability,Review replenishment and substitute options before demand is accelerated.,Product
+6,PRD015,Atelier Stripe Trim 15,Custom Floorcovering,Trim,Southeast,Digital catalog,58.7,83.2,386212.01,30.9,0.004,0.176,69.9,56.9,2,184456.24,17.9,16,Protect availability,Review replenishment and substitute options before demand is accelerated.,Merchandising
+7,PRD036,Heritage Edit Wallpaper 36,Custom Floorcovering,Wallpaper,West,Sample library,57.5,84.0,636497.99,-2.8,0.0027,0.1148,84.2,98.1,2,118829.35,15.7,27,Improve conversion,"Tighten sample follow-up and sales enablement for high-interest, low-order traffic.",Product
+8,PRD008,Studio Neutrals Furniture 08,Modern Wallcovering,Furniture,Midwest,Trade showroom,57.4,61.1,1039003.34,30.1,0.0017,0.0823,79.3,99.0,2,364533.85,14.0,40,Fix data trust,Resolve source mismatches before this product enters recurring executive reporting.,Data Insights
+9,PRD014,Contract Essentials Trim 14,Heritage Textiles,Trim,Northeast,Sample library,57.1,91.3,231514.1,18.1,0.0054,0.2439,66.5,99.0,1,280686.83,17.3,11,Fix data trust,Resolve source mismatches before this product enters recurring executive reporting.,Sales
+10,PRD020,Studio Neutrals Wallpaper 20,Studio Paint,Wallpaper,Southeast,Sales rep,56.4,100.0,833163.97,11.6,0.002,0.0889,70.9,82.9,0,311185.67,12.3,46,Scale demand,Increase showroom and digital merchandising for a high-relevance product family.,Showroom Ops
+11,PRD039,Archive Revival Furniture 39,Editorial Shop,Furniture,Southeast,Trade showroom,56.2,73.7,1200362.91,29.2,0.0017,0.0798,68.0,64.6,3,173194.41,11.3,20,Protect availability,Resolve source mismatches before this product enters recurring executive reporting.,Product
+12,PRD043,Pattern House Paint 43,Modern Wallcovering,Paint,Northeast,Trade showroom,56.2,92.0,516894.06,-0.6,0.0031,0.1384,79.5,95.7,1,195559.4,10.8,21,Improve conversion,"Tighten sample follow-up and sales enablement for high-interest, low-order traffic.",Showroom Ops
+13,PRD032,Heritage Edit Rug 32,Custom Floorcovering,Rug,Midwest,Sales rep,55.6,74.7,976707.51,22.1,0.0017,0.0813,78.4,62.9,3,131696.77,14.7,42,Protect availability,Review replenishment and substitute options before demand is accelerated.,Product
+14,PRD041,Atelier Stripe Fabric 41,Studio Paint,Fabric,West,Trade showroom,55.1,100.0,646585.8,7.6,0.0024,0.1083,72.8,67.0,0,114029.31,10.4,43,Protect availability,Review replenishment and substitute options before demand is accelerated.,Sales
+15,PRD013,Studio Neutrals Furniture 13,Editorial Shop,Furniture,Midwest,Sales rep,54.4,91.2,1088072.52,3.0,0.0018,0.0809,61.6,92.1,1,213745.44,9.1,11,Scale demand,Increase showroom and digital merchandising for a high-relevance product family.,Showroom Ops

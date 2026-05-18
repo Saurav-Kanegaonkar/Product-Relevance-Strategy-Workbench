@@ -1,0 +1,49 @@
+product_id,product_name,brand,category,collection,region,primary_touchpoint,launch_month,price_tier,margin_band,inventory_readiness,target_segment,merchant_owner
+PRD001,Atelier Stripe Rug 01,Studio Paint,Rug,Pattern House,Midwest,Sales rep,2025-09,Premium,0.546,77.9,Hospitality,Merchandising
+PRD002,Archive Revival Wallpaper 02,Modern Wallcovering,Wallpaper,Studio Neutrals,Northeast,Sample library,2025-10,Premium,0.535,80.3,Hospitality,Showroom Ops
+PRD003,Studio Neutrals Trim 03,Studio Paint,Trim,Color Lab,Southeast,Trade showroom,2026-03,Ultra,0.607,59.3,Hospitality,Data Insights
+PRD004,Color Lab Wallpaper 04,Studio Paint,Wallpaper,Heritage Edit,Southwest,Sample library,2025-11,Core,0.459,71.8,Architect,Showroom Ops
+PRD005,Archive Revival Fabric 05,Studio Paint,Fabric,Pattern House,Southeast,Sales rep,2025-12,Ultra,0.653,78.8,Retail partner,Data Insights
+PRD006,Atelier Stripe Paint 06,Editorial Shop,Paint,Atelier Stripe,Southeast,Sample library,2026-03,Ultra,0.641,73.5,Hospitality,Showroom Ops
+PRD007,Archive Revival Trim 07,Heritage Textiles,Trim,Heritage Edit,Southwest,Sample library,2026-03,Premium,0.583,84.4,Luxury homeowner,Showroom Ops
+PRD008,Studio Neutrals Furniture 08,Modern Wallcovering,Furniture,Archive Revival,Midwest,Trade showroom,2026-03,Premium,0.617,99,Hospitality,Showroom Ops
+PRD009,Botanical Study Rug 09,Heritage Textiles,Rug,Color Lab,Southeast,Digital catalog,2026-03,Ultra,0.64,68.8,Retail partner,Showroom Ops
+PRD010,Color Lab Wallpaper 10,Studio Paint,Wallpaper,Archive Revival,Southwest,Digital catalog,2025-09,Core,0.478,56.7,Residential designer,Merchandising
+PRD011,Atelier Stripe Furniture 11,Custom Floorcovering,Furniture,Heritage Edit,Midwest,Digital catalog,2026-02,Ultra,0.664,99,Hospitality,Merchandising
+PRD012,Color Lab Rug 12,Custom Floorcovering,Rug,Atelier Stripe,Midwest,Sales rep,2025-09,Core,0.492,70.9,Residential designer,Product
+PRD013,Studio Neutrals Furniture 13,Editorial Shop,Furniture,Botanical Study,Midwest,Sales rep,2025-12,Ultra,0.62,92.1,Retail partner,Sales
+PRD014,Contract Essentials Trim 14,Heritage Textiles,Trim,Heritage Edit,Northeast,Sample library,2026-02,Core,0.511,99,Residential designer,Sales
+PRD015,Atelier Stripe Trim 15,Custom Floorcovering,Trim,Pattern House,Southeast,Digital catalog,2026-03,Premium,0.539,56.9,Architect,Merchandising
+PRD016,Heritage Edit Furniture 16,Heritage Textiles,Furniture,Atelier Stripe,West,Digital catalog,2026-02,Ultra,0.604,68.1,Luxury homeowner,Merchandising
+PRD017,Color Lab Paint 17,Custom Floorcovering,Paint,Heritage Edit,West,Sample library,2026-03,Premium,0.528,67.4,Luxury homeowner,Product
+PRD018,Botanical Study Fabric 18,Editorial Shop,Fabric,Contract Essentials,Northeast,Digital catalog,2026-01,Ultra,0.64,79.1,Residential designer,Sales
+PRD019,Contract Essentials Wallpaper 19,Editorial Shop,Wallpaper,Contract Essentials,West,Sample library,2026-03,Ultra,0.604,92.2,Luxury homeowner,Showroom Ops
+PRD020,Studio Neutrals Wallpaper 20,Studio Paint,Wallpaper,Pattern House,Southeast,Sales rep,2026-03,Ultra,0.582,82.9,Luxury homeowner,Showroom Ops
+PRD021,Pattern House Trim 21,Editorial Shop,Trim,Contract Essentials,Midwest,Trade showroom,2025-10,Ultra,0.63,80.4,Retail partner,Data Insights
+PRD022,Contract Essentials Fabric 22,Heritage Textiles,Fabric,Studio Neutrals,Midwest,Trade showroom,2025-09,Core,0.468,94.6,Hospitality,Showroom Ops
+PRD023,Color Lab Trim 23,Custom Floorcovering,Trim,Botanical Study,Northeast,Digital catalog,2026-03,Premium,0.546,81.2,Residential designer,Sales
+PRD024,Archive Revival Fabric 24,Studio Paint,Fabric,Color Lab,Southeast,Sales rep,2025-10,Core,0.489,81.4,Residential designer,Showroom Ops
+PRD025,Archive Revival Rug 25,Studio Paint,Rug,Studio Neutrals,Southeast,Sample library,2026-03,Core,0.462,82.3,Retail partner,Merchandising
+PRD026,Studio Neutrals Trim 26,Custom Floorcovering,Trim,Pattern House,Southeast,Sample library,2026-01,Premium,0.534,80.9,Architect,Sales
+PRD027,Studio Neutrals Furniture 27,Editorial Shop,Furniture,Studio Neutrals,Southeast,Sales rep,2026-03,Premium,0.6,83.5,Retail partner,Product
+PRD028,Archive Revival Rug 28,Studio Paint,Rug,Contract Essentials,Northeast,Sample library,2025-12,Core,0.472,86.7,Luxury homeowner,Merchandising
+PRD029,Studio Neutrals Furniture 29,Modern Wallcovering,Furniture,Atelier Stripe,West,Sample library,2025-12,Ultra,0.671,98.0,Hospitality,Data Insights
+PRD030,Archive Revival Wallpaper 30,Heritage Textiles,Wallpaper,Studio Neutrals,Southwest,Digital catalog,2025-12,Core,0.496,77.5,Retail partner,Merchandising
+PRD031,Pattern House Fabric 31,Studio Paint,Fabric,Atelier Stripe,Southwest,Sales rep,2025-09,Ultra,0.589,75.5,Residential designer,Showroom Ops
+PRD032,Heritage Edit Rug 32,Custom Floorcovering,Rug,Archive Revival,Midwest,Sales rep,2025-11,Ultra,0.65,62.9,Retail partner,Data Insights
+PRD033,Color Lab Paint 33,Studio Paint,Paint,Color Lab,Southwest,Sample library,2025-09,Premium,0.614,78.6,Residential designer,Data Insights
+PRD034,Botanical Study Paint 34,Studio Paint,Paint,Color Lab,Southwest,Sales rep,2025-12,Ultra,0.648,93.9,Architect,Showroom Ops
+PRD035,Color Lab Paint 35,Studio Paint,Paint,Color Lab,Northeast,Sample library,2026-03,Ultra,0.635,66.5,Luxury homeowner,Sales
+PRD036,Heritage Edit Wallpaper 36,Custom Floorcovering,Wallpaper,Color Lab,West,Sample library,2025-11,Ultra,0.646,98.1,Residential designer,Merchandising
+PRD037,Studio Neutrals Paint 37,Custom Floorcovering,Paint,Archive Revival,West,Sales rep,2026-03,Premium,0.612,90.8,Luxury homeowner,Data Insights
+PRD038,Heritage Edit Paint 38,Editorial Shop,Paint,Color Lab,Midwest,Digital catalog,2026-02,Premium,0.516,81.6,Retail partner,Showroom Ops
+PRD039,Archive Revival Furniture 39,Editorial Shop,Furniture,Atelier Stripe,Southeast,Trade showroom,2025-09,Ultra,0.6,64.6,Luxury homeowner,Product
+PRD040,Archive Revival Paint 40,Custom Floorcovering,Paint,Archive Revival,Southwest,Sample library,2026-01,Core,0.423,99,Hospitality,Sales
+PRD041,Atelier Stripe Fabric 41,Studio Paint,Fabric,Heritage Edit,West,Trade showroom,2026-01,Premium,0.594,67.0,Residential designer,Product
+PRD042,Studio Neutrals Wallpaper 42,Modern Wallcovering,Wallpaper,Botanical Study,Northeast,Sales rep,2026-01,Core,0.424,86.4,Architect,Data Insights
+PRD043,Pattern House Paint 43,Modern Wallcovering,Paint,Heritage Edit,Northeast,Trade showroom,2026-03,Ultra,0.609,95.7,Architect,Merchandising
+PRD044,Botanical Study Rug 44,Heritage Textiles,Rug,Color Lab,Southeast,Digital catalog,2025-12,Core,0.51,99,Retail partner,Data Insights
+PRD045,Archive Revival Fabric 45,Custom Floorcovering,Fabric,Atelier Stripe,Southeast,Sample library,2025-12,Ultra,0.65,76.1,Luxury homeowner,Sales
+PRD046,Contract Essentials Furniture 46,Editorial Shop,Furniture,Color Lab,Midwest,Sales rep,2026-03,Premium,0.516,93.7,Hospitality,Product
+PRD047,Pattern House Trim 47,Modern Wallcovering,Trim,Atelier Stripe,Southwest,Sample library,2025-12,Premium,0.516,95.0,Hospitality,Showroom Ops
+PRD048,Contract Essentials Rug 48,Editorial Shop,Rug,Studio Neutrals,Southeast,Trade showroom,2026-02,Premium,0.545,88.5,Hospitality,Showroom Ops

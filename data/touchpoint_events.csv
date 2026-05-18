@@ -1,0 +1,421 @@
+event_id,event_date,product_id,touchpoint,event_type,engagement_score,estimated_pipeline_value
+EVT0001,2026-02-21,PRD006,Sales rep,showroom feature,81.9,4512.78
+EVT0002,2026-04-10,PRD035,Sales rep,launch,99.7,7423.66
+EVT0003,2026-02-16,PRD022,Sample library,showroom feature,86.7,12213.66
+EVT0004,2026-04-06,PRD008,Trade showroom,collection story,98,25430.36
+EVT0005,2026-01-07,PRD039,Sales rep,stockout risk,76.5,8878.9
+EVT0006,2026-01-25,PRD035,Trade showroom,stockout risk,77.3,17652.44
+EVT0007,2026-04-19,PRD037,Sales rep,stockout risk,73.6,12926.85
+EVT0008,2026-04-01,PRD037,Sales rep,sales enablement,58.7,23451.66
+EVT0009,2026-01-30,PRD012,Digital catalog,collection story,67.7,32304.14
+EVT0010,2026-04-27,PRD044,Sales rep,collection story,48.1,5785.31
+EVT0011,2026-01-29,PRD016,Sample library,collection story,70.1,36197.06
+EVT0012,2026-04-06,PRD026,Sales rep,launch,74.1,33617.21
+EVT0013,2026-01-21,PRD041,Sample library,showroom feature,84.2,9620.94
+EVT0014,2026-02-12,PRD024,Trade showroom,sales enablement,58.0,15144.41
+EVT0015,2026-02-04,PRD013,Digital catalog,stockout risk,43.0,25647.84
+EVT0016,2026-04-09,PRD028,Sample library,sample spike,91.8,7672.2
+EVT0017,2026-03-01,PRD015,Trade showroom,collection story,98,5090.52
+EVT0018,2026-04-24,PRD029,Sales rep,sales enablement,57.0,6111.35
+EVT0019,2026-01-12,PRD009,Digital catalog,collection story,72.0,15711.59
+EVT0020,2026-03-12,PRD024,Sales rep,showroom feature,93.9,15768.38
+EVT0021,2026-01-05,PRD033,Sales rep,stockout risk,84.6,8432.83
+EVT0022,2026-04-06,PRD044,Sales rep,showroom feature,78.4,37662.4
+EVT0023,2026-02-28,PRD033,Digital catalog,sample spike,81.3,24041.46
+EVT0024,2026-04-20,PRD046,Sample library,launch,73.5,18059.65
+EVT0025,2026-04-24,PRD016,Trade showroom,showroom feature,84.7,29471.03
+EVT0026,2026-02-21,PRD022,Sample library,sample spike,53.9,14311.21
+EVT0027,2026-03-28,PRD039,Sample library,stockout risk,51.4,35074.26
+EVT0028,2026-03-26,PRD007,Sales rep,showroom feature,55.0,33680.05
+EVT0029,2026-02-23,PRD045,Trade showroom,launch,90.5,34490.25
+EVT0030,2026-03-10,PRD042,Trade showroom,collection story,80.1,16510.14
+EVT0031,2026-01-11,PRD046,Trade showroom,stockout risk,79.6,9609.48
+EVT0032,2026-01-10,PRD021,Digital catalog,launch,66.4,32391.88
+EVT0033,2026-03-26,PRD001,Sales rep,stockout risk,74.9,39165.76
+EVT0034,2026-04-04,PRD043,Sales rep,stockout risk,61.2,21058.69
+EVT0035,2026-02-06,PRD020,Trade showroom,collection story,98,7791.85
+EVT0036,2026-02-22,PRD047,Sales rep,showroom feature,70.8,15806.62
+EVT0037,2026-01-09,PRD014,Trade showroom,showroom feature,56.0,41670.74
+EVT0038,2026-04-27,PRD006,Trade showroom,collection story,59.0,6630.23
+EVT0039,2026-02-19,PRD004,Sample library,launch,66.3,7264.89
+EVT0040,2026-04-25,PRD006,Digital catalog,launch,68.6,24790.28
+EVT0041,2026-01-15,PRD042,Sample library,sales enablement,75.9,4510.16
+EVT0042,2026-03-22,PRD011,Digital catalog,collection story,39.6,38453.87
+EVT0043,2026-03-16,PRD029,Trade showroom,launch,79.6,7648.83
+EVT0044,2026-04-09,PRD006,Digital catalog,sample spike,71.8,41800.87
+EVT0045,2026-02-20,PRD028,Digital catalog,stockout risk,30.5,10574.76
+EVT0046,2026-03-02,PRD038,Sample library,stockout risk,67.4,39409.44
+EVT0047,2026-03-26,PRD048,Sales rep,collection story,18,6947.34
+EVT0048,2026-03-05,PRD033,Trade showroom,sample spike,65.5,24652.37
+EVT0049,2026-03-25,PRD010,Sample library,collection story,66.5,18234.39
+EVT0050,2026-03-31,PRD030,Digital catalog,sales enablement,74.6,32205.2
+EVT0051,2026-01-22,PRD018,Sales rep,collection story,51.4,5085.07
+EVT0052,2026-04-14,PRD020,Sales rep,sales enablement,42.5,22648.0
+EVT0053,2026-01-02,PRD018,Sample library,stockout risk,71.9,17734.28
+EVT0054,2026-01-15,PRD017,Sales rep,sample spike,91.6,13731.06
+EVT0055,2026-04-19,PRD018,Sales rep,collection story,81.3,39644.48
+EVT0056,2026-04-09,PRD016,Sample library,sales enablement,89.7,32158.46
+EVT0057,2026-04-16,PRD031,Sales rep,stockout risk,76.7,27708.32
+EVT0058,2026-03-23,PRD006,Sample library,sales enablement,76.6,13192.39
+EVT0059,2026-01-19,PRD045,Trade showroom,sample spike,96.3,29549.9
+EVT0060,2026-02-07,PRD044,Trade showroom,stockout risk,75.0,35455.34
+EVT0061,2026-03-06,PRD008,Sample library,showroom feature,100,33679.96
+EVT0062,2026-01-28,PRD043,Digital catalog,sample spike,88.8,12311.66
+EVT0063,2026-02-27,PRD013,Sales rep,sales enablement,76.9,37506.58
+EVT0064,2026-01-18,PRD038,Digital catalog,collection story,85.3,7784.64
+EVT0065,2026-02-13,PRD011,Sample library,showroom feature,92.4,35755.22
+EVT0066,2026-03-18,PRD010,Trade showroom,collection story,76.5,40189.6
+EVT0067,2026-01-29,PRD018,Sample library,launch,100,12514.72
+EVT0068,2026-01-15,PRD033,Sales rep,stockout risk,65.9,5920.04
+EVT0069,2026-01-11,PRD044,Trade showroom,sample spike,93.3,37738.73
+EVT0070,2026-03-07,PRD011,Digital catalog,sales enablement,49.5,32276.89
+EVT0071,2026-02-18,PRD024,Sales rep,showroom feature,67.1,4558.7
+EVT0072,2026-01-20,PRD037,Digital catalog,sample spike,59.8,20984.34
+EVT0073,2026-03-04,PRD005,Sales rep,sample spike,53.8,12171.45
+EVT0074,2026-04-24,PRD015,Trade showroom,launch,93.2,20606.15
+EVT0075,2026-02-11,PRD044,Trade showroom,collection story,52.0,12276.62
+EVT0076,2026-04-21,PRD014,Trade showroom,collection story,38.6,38120.61
+EVT0077,2026-01-06,PRD042,Sales rep,launch,100,11257.76
+EVT0078,2026-04-06,PRD009,Sales rep,launch,63.3,28369.56
+EVT0079,2026-01-19,PRD030,Sample library,sales enablement,97.1,30588.82
+EVT0080,2026-03-04,PRD042,Digital catalog,showroom feature,71.1,31909.18
+EVT0081,2026-01-14,PRD017,Sales rep,showroom feature,60.2,16982.75
+EVT0082,2026-02-28,PRD024,Digital catalog,stockout risk,48.2,35385.72
+EVT0083,2026-01-25,PRD046,Sales rep,sample spike,84.9,37407.23
+EVT0084,2026-02-18,PRD025,Digital catalog,stockout risk,66.7,18960.66
+EVT0085,2026-04-18,PRD015,Sample library,stockout risk,70.0,17602.37
+EVT0086,2026-02-03,PRD020,Sample library,stockout risk,53.7,16467.33
+EVT0087,2026-03-18,PRD014,Sample library,showroom feature,52.7,27660.92
+EVT0088,2026-03-27,PRD024,Sample library,launch,51.0,12587.97
+EVT0089,2026-04-25,PRD003,Digital catalog,sales enablement,49.7,18012.85
+EVT0090,2026-04-09,PRD040,Sales rep,stockout risk,55.4,23489.77
+EVT0091,2026-04-15,PRD029,Sales rep,collection story,32.6,32925.56
+EVT0092,2026-03-10,PRD003,Digital catalog,stockout risk,81.4,22349.28
+EVT0093,2026-03-24,PRD018,Sample library,showroom feature,93.2,40159.13
+EVT0094,2026-03-01,PRD015,Sales rep,sales enablement,60.6,23269.99
+EVT0095,2026-03-12,PRD037,Sales rep,showroom feature,62.2,30240.16
+EVT0096,2026-03-13,PRD031,Sample library,launch,100,23516.39
+EVT0097,2026-02-28,PRD044,Sales rep,sales enablement,35.3,22955.78
+EVT0098,2026-01-22,PRD048,Trade showroom,sales enablement,37.2,25908.85
+EVT0099,2026-02-24,PRD016,Digital catalog,sales enablement,83.1,32569.39
+EVT0100,2026-02-05,PRD022,Sales rep,collection story,35.1,24994.62
+EVT0101,2026-03-12,PRD027,Sample library,sales enablement,51.9,41157.61
+EVT0102,2026-02-10,PRD039,Sample library,stockout risk,57.8,10828.83
+EVT0103,2026-02-04,PRD044,Sales rep,stockout risk,76.6,32970.47
+EVT0104,2026-04-14,PRD035,Digital catalog,stockout risk,83.4,3192.24
+EVT0105,2026-02-15,PRD037,Digital catalog,launch,76.5,27420.6
+EVT0106,2026-04-18,PRD010,Trade showroom,sample spike,94.4,39282.95
+EVT0107,2026-02-17,PRD021,Sales rep,collection story,71.2,20512.23
+EVT0108,2026-03-22,PRD008,Digital catalog,stockout risk,73.5,19439.89
+EVT0109,2026-04-14,PRD037,Sales rep,collection story,78.7,37276.59
+EVT0110,2026-04-26,PRD024,Sales rep,stockout risk,53.6,14716.66
+EVT0111,2026-01-30,PRD020,Trade showroom,launch,84.5,17574.91
+EVT0112,2026-02-23,PRD012,Sample library,showroom feature,79.6,10297.71
+EVT0113,2026-04-10,PRD017,Digital catalog,collection story,61.2,20977.69
+EVT0114,2026-02-25,PRD018,Trade showroom,sample spike,49.5,41537.02
+EVT0115,2026-04-17,PRD044,Digital catalog,showroom feature,69.5,39373.95
+EVT0116,2026-03-07,PRD032,Digital catalog,collection story,67.6,15514.83
+EVT0117,2026-04-11,PRD028,Sales rep,stockout risk,92.1,8787.69
+EVT0118,2026-01-09,PRD024,Sales rep,stockout risk,65.1,29417.41
+EVT0119,2026-01-14,PRD046,Sample library,stockout risk,30.7,28440.26
+EVT0120,2026-03-23,PRD017,Sales rep,showroom feature,79.9,20238.78
+EVT0121,2026-02-14,PRD014,Sales rep,showroom feature,96.1,10983.98
+EVT0122,2026-03-26,PRD025,Digital catalog,sample spike,94.0,28317.26
+EVT0123,2026-03-21,PRD044,Trade showroom,showroom feature,92.0,11748.04
+EVT0124,2026-02-07,PRD021,Trade showroom,stockout risk,54.0,11460.66
+EVT0125,2026-02-17,PRD027,Digital catalog,launch,78.3,6784.11
+EVT0126,2026-04-11,PRD041,Sample library,sales enablement,91.7,16254.8
+EVT0127,2026-04-12,PRD042,Sales rep,stockout risk,80.3,29795.99
+EVT0128,2026-02-23,PRD043,Trade showroom,launch,89.5,38715.1
+EVT0129,2026-02-10,PRD006,Trade showroom,sales enablement,41.3,36025.73
+EVT0130,2026-01-02,PRD016,Digital catalog,sample spike,85.9,32229.95
+EVT0131,2026-02-01,PRD032,Digital catalog,sales enablement,69.7,8830.24
+EVT0132,2026-02-10,PRD006,Sample library,launch,63.6,26515.22
+EVT0133,2026-03-01,PRD029,Trade showroom,showroom feature,70.9,29479.03
+EVT0134,2026-02-11,PRD025,Sales rep,collection story,78.3,26505.7
+EVT0135,2026-02-18,PRD011,Digital catalog,collection story,73.7,9187.16
+EVT0136,2026-02-09,PRD037,Sample library,sales enablement,34.8,12565.68
+EVT0137,2026-04-09,PRD005,Sales rep,stockout risk,56.8,5562.37
+EVT0138,2026-01-30,PRD026,Sales rep,sales enablement,67.1,31960.08
+EVT0139,2026-04-30,PRD042,Trade showroom,collection story,85.1,16927.14
+EVT0140,2026-03-14,PRD009,Sales rep,sales enablement,98,22048.01
+EVT0141,2026-02-15,PRD010,Trade showroom,sample spike,67.6,30305.4
+EVT0142,2026-01-03,PRD019,Sales rep,sample spike,69.2,5782.73
+EVT0143,2026-01-09,PRD028,Digital catalog,showroom feature,82.2,6168.22
+EVT0144,2026-04-04,PRD018,Sample library,stockout risk,69.4,21916.75
+EVT0145,2026-04-22,PRD030,Sample library,collection story,62.5,22392.26
+EVT0146,2026-04-19,PRD018,Digital catalog,collection story,69.4,18053.45
+EVT0147,2026-03-06,PRD029,Trade showroom,sales enablement,38.1,8599.17
+EVT0148,2026-01-14,PRD008,Trade showroom,sample spike,72.0,37745.99
+EVT0149,2026-02-18,PRD046,Digital catalog,collection story,66.8,18354.83
+EVT0150,2026-01-23,PRD010,Trade showroom,sample spike,95.8,3833.83
+EVT0151,2026-01-13,PRD001,Digital catalog,stockout risk,78.3,28951.58
+EVT0152,2026-03-09,PRD033,Sales rep,sample spike,67.8,35370.61
+EVT0153,2026-03-24,PRD014,Digital catalog,stockout risk,92.4,9466.03
+EVT0154,2026-03-02,PRD009,Sales rep,sample spike,70.2,6246.21
+EVT0155,2026-04-06,PRD028,Trade showroom,showroom feature,75.2,23903.8
+EVT0156,2026-01-13,PRD032,Digital catalog,sample spike,62.6,4925.19
+EVT0157,2026-02-14,PRD006,Sample library,showroom feature,87.5,4453.85
+EVT0158,2026-03-06,PRD009,Digital catalog,stockout risk,78.1,5152.43
+EVT0159,2026-01-28,PRD021,Trade showroom,collection story,65.6,19265.94
+EVT0160,2026-01-07,PRD026,Trade showroom,collection story,76.0,13922.04
+EVT0161,2026-02-10,PRD041,Sample library,stockout risk,23.3,16339.14
+EVT0162,2026-02-24,PRD015,Sales rep,stockout risk,50.2,28285.65
+EVT0163,2026-03-26,PRD029,Digital catalog,launch,61.8,28051.72
+EVT0164,2026-01-07,PRD034,Digital catalog,sales enablement,52.1,12392.27
+EVT0165,2026-04-15,PRD035,Trade showroom,stockout risk,64.2,6633.66
+EVT0166,2026-04-20,PRD014,Trade showroom,showroom feature,45.6,18305.06
+EVT0167,2026-03-15,PRD019,Sample library,collection story,63.5,23792.09
+EVT0168,2026-02-14,PRD007,Sales rep,launch,64.2,6775.87
+EVT0169,2026-03-02,PRD045,Sample library,sales enablement,39.0,30571.79
+EVT0170,2026-02-12,PRD048,Trade showroom,showroom feature,94.9,29161.34
+EVT0171,2026-03-03,PRD011,Trade showroom,sales enablement,60.0,9259.51
+EVT0172,2026-01-30,PRD020,Trade showroom,stockout risk,55.0,32926.58
+EVT0173,2026-01-04,PRD015,Sales rep,showroom feature,37.7,39664.87
+EVT0174,2026-01-30,PRD026,Sample library,launch,68.5,41281.86
+EVT0175,2026-01-18,PRD042,Digital catalog,launch,57.0,16678.8
+EVT0176,2026-04-16,PRD021,Sales rep,collection story,73.7,8371.41
+EVT0177,2026-02-07,PRD029,Trade showroom,sales enablement,89.7,33280.28
+EVT0178,2026-04-07,PRD011,Trade showroom,launch,82.2,9026.15
+EVT0179,2026-03-16,PRD022,Sample library,stockout risk,77.1,15788.45
+EVT0180,2026-01-17,PRD012,Sample library,collection story,55.8,4328.05
+EVT0181,2026-04-03,PRD005,Trade showroom,launch,82.9,30441.44
+EVT0182,2026-02-11,PRD030,Trade showroom,showroom feature,67.7,34319.09
+EVT0183,2026-01-15,PRD029,Sales rep,sales enablement,62.1,28107.08
+EVT0184,2026-04-15,PRD004,Sample library,sales enablement,76.5,31789.94
+EVT0185,2026-04-13,PRD027,Sample library,showroom feature,52.4,39346.26
+EVT0186,2026-01-14,PRD018,Trade showroom,showroom feature,82.4,9387.04
+EVT0187,2026-03-24,PRD012,Sales rep,sample spike,81.0,19733.9
+EVT0188,2026-02-11,PRD035,Sample library,sales enablement,67.9,16533.75
+EVT0189,2026-01-03,PRD042,Sample library,collection story,72.0,21979.49
+EVT0190,2026-03-11,PRD036,Sales rep,showroom feature,100,30739.21
+EVT0191,2026-01-24,PRD015,Trade showroom,launch,79.1,27217.35
+EVT0192,2026-03-05,PRD039,Digital catalog,sample spike,66.4,27138.0
+EVT0193,2026-02-28,PRD029,Sample library,stockout risk,69.2,11991.54
+EVT0194,2026-01-04,PRD006,Trade showroom,launch,100,35112.22
+EVT0195,2026-02-18,PRD039,Digital catalog,launch,56.9,25524.46
+EVT0196,2026-01-02,PRD019,Sales rep,launch,87.4,5771.77
+EVT0197,2026-02-06,PRD030,Sales rep,sample spike,88.3,10337.55
+EVT0198,2026-01-19,PRD020,Digital catalog,showroom feature,100,5420.25
+EVT0199,2026-04-30,PRD020,Sample library,sales enablement,64.5,28638.06
+EVT0200,2026-01-07,PRD036,Sales rep,showroom feature,49.1,17633.94
+EVT0201,2026-01-10,PRD008,Digital catalog,collection story,69.9,21557.91
+EVT0202,2026-02-01,PRD024,Sales rep,launch,82.1,15035.7
+EVT0203,2026-03-31,PRD048,Sample library,stockout risk,71.8,7131.01
+EVT0204,2026-03-28,PRD033,Sample library,sample spike,68.8,17123.2
+EVT0205,2026-04-14,PRD026,Sales rep,collection story,93.5,29691.2
+EVT0206,2026-04-15,PRD012,Digital catalog,launch,68.4,10679.58
+EVT0207,2026-04-28,PRD004,Sales rep,collection story,63.0,35849.66
+EVT0208,2026-03-29,PRD029,Sales rep,collection story,62.9,39642.14
+EVT0209,2026-04-06,PRD004,Trade showroom,showroom feature,59.6,7112.69
+EVT0210,2026-03-31,PRD006,Sales rep,sample spike,54.0,19634.04
+EVT0211,2026-02-02,PRD022,Sales rep,launch,65.5,24423.51
+EVT0212,2026-01-15,PRD025,Digital catalog,sales enablement,77.0,3288.07
+EVT0213,2026-01-30,PRD007,Sample library,launch,66.6,16491.5
+EVT0214,2026-01-05,PRD045,Digital catalog,sales enablement,61.7,6574.84
+EVT0215,2026-03-17,PRD037,Digital catalog,showroom feature,96.8,37585.09
+EVT0216,2026-01-06,PRD048,Digital catalog,sample spike,79.1,11363.0
+EVT0217,2026-02-11,PRD012,Sales rep,collection story,84.5,31812.18
+EVT0218,2026-04-03,PRD043,Trade showroom,stockout risk,59.5,14479.19
+EVT0219,2026-04-19,PRD045,Trade showroom,showroom feature,65.7,17312.18
+EVT0220,2026-03-04,PRD043,Trade showroom,sales enablement,84.9,26139.9
+EVT0221,2026-04-29,PRD043,Sales rep,showroom feature,78.5,31845.52
+EVT0222,2026-04-22,PRD020,Sales rep,sample spike,94.4,41348.17
+EVT0223,2026-04-20,PRD029,Trade showroom,stockout risk,62.8,27464.81
+EVT0224,2026-01-23,PRD014,Sales rep,launch,64.1,28873.19
+EVT0225,2026-01-14,PRD013,Digital catalog,collection story,78.6,21452.62
+EVT0226,2026-02-06,PRD042,Sample library,launch,38.2,6464.45
+EVT0227,2026-04-29,PRD030,Sample library,collection story,42.0,13125.03
+EVT0228,2026-04-30,PRD001,Digital catalog,launch,53.7,35245.14
+EVT0229,2026-03-23,PRD010,Sample library,sample spike,100,35460.42
+EVT0230,2026-04-05,PRD014,Sample library,collection story,60.8,35619.78
+EVT0231,2026-03-22,PRD020,Trade showroom,collection story,49.1,28885.06
+EVT0232,2026-03-16,PRD036,Sample library,sample spike,82.9,5993.46
+EVT0233,2026-01-01,PRD038,Sales rep,sample spike,84.7,9446.34
+EVT0234,2026-04-03,PRD023,Sample library,showroom feature,83.2,31044.35
+EVT0235,2026-04-01,PRD003,Trade showroom,stockout risk,89.5,31766.81
+EVT0236,2026-02-01,PRD034,Trade showroom,launch,60.6,4493.4
+EVT0237,2026-01-08,PRD043,Sample library,sample spike,100,12996.31
+EVT0238,2026-02-15,PRD047,Sales rep,stockout risk,57.9,17790.84
+EVT0239,2026-01-28,PRD013,Digital catalog,sample spike,70.4,36613.0
+EVT0240,2026-03-13,PRD022,Sales rep,showroom feature,69.2,28262.27
+EVT0241,2026-01-25,PRD031,Sample library,showroom feature,83.6,6030.32
+EVT0242,2026-04-28,PRD030,Sample library,showroom feature,94.8,23851.13
+EVT0243,2026-04-02,PRD038,Sales rep,sales enablement,76.4,20055.23
+EVT0244,2026-02-25,PRD026,Sample library,stockout risk,69.4,26847.58
+EVT0245,2026-01-02,PRD018,Sample library,launch,89.2,15388.89
+EVT0246,2026-04-17,PRD036,Sample library,showroom feature,86.2,29221.85
+EVT0247,2026-03-24,PRD037,Trade showroom,launch,56.6,20426.82
+EVT0248,2026-03-20,PRD022,Digital catalog,sample spike,47.1,26971.71
+EVT0249,2026-01-25,PRD007,Digital catalog,collection story,63.2,3437.92
+EVT0250,2026-04-24,PRD037,Trade showroom,showroom feature,100,33190.17
+EVT0251,2026-03-06,PRD022,Digital catalog,sales enablement,22.3,11796.05
+EVT0252,2026-02-03,PRD038,Sales rep,showroom feature,87.4,21815.83
+EVT0253,2026-03-14,PRD009,Sales rep,showroom feature,38.2,33883.39
+EVT0254,2026-04-03,PRD027,Digital catalog,sales enablement,62.9,2866.86
+EVT0255,2026-04-14,PRD024,Sample library,showroom feature,53.9,9696.18
+EVT0256,2026-01-03,PRD029,Sales rep,sample spike,96.8,4593.64
+EVT0257,2026-03-05,PRD045,Sales rep,launch,100,28607.92
+EVT0258,2026-03-29,PRD031,Sample library,sales enablement,78.4,27339.54
+EVT0259,2026-02-04,PRD008,Sample library,sales enablement,92.3,24135.43
+EVT0260,2026-01-02,PRD022,Digital catalog,sample spike,99.8,11912.2
+EVT0261,2026-04-07,PRD029,Trade showroom,sample spike,59.4,17127.8
+EVT0262,2026-01-14,PRD032,Sample library,showroom feature,83.1,11833.53
+EVT0263,2026-03-30,PRD017,Sample library,launch,82.3,34934.11
+EVT0264,2026-01-22,PRD033,Sales rep,sales enablement,67.4,24875.39
+EVT0265,2026-01-12,PRD037,Trade showroom,sample spike,70.6,31650.64
+EVT0266,2026-02-11,PRD021,Sales rep,sales enablement,69.8,38366.25
+EVT0267,2026-02-16,PRD031,Digital catalog,sample spike,97.6,16262.68
+EVT0268,2026-04-01,PRD039,Digital catalog,launch,78.9,24025.64
+EVT0269,2026-03-09,PRD018,Sample library,collection story,36.5,32344.73
+EVT0270,2026-01-13,PRD033,Sample library,sales enablement,78.0,8479.13
+EVT0271,2026-04-30,PRD010,Trade showroom,stockout risk,96.9,32098.93
+EVT0272,2026-02-01,PRD018,Digital catalog,launch,68.6,12588.13
+EVT0273,2026-01-12,PRD045,Trade showroom,collection story,63.9,9372.31
+EVT0274,2026-01-23,PRD037,Sales rep,sample spike,72.1,39370.94
+EVT0275,2026-01-13,PRD029,Digital catalog,stockout risk,68.1,8194.98
+EVT0276,2026-04-07,PRD008,Trade showroom,collection story,62.1,25136.16
+EVT0277,2026-01-15,PRD041,Trade showroom,launch,82.4,36205.27
+EVT0278,2026-03-11,PRD025,Digital catalog,showroom feature,78.2,8903.53
+EVT0279,2026-01-27,PRD021,Sales rep,showroom feature,80.9,15687.6
+EVT0280,2026-03-24,PRD006,Sales rep,stockout risk,72.6,30335.46
+EVT0281,2026-01-15,PRD016,Trade showroom,collection story,67.1,10658.28
+EVT0282,2026-04-16,PRD031,Trade showroom,showroom feature,100,7300.77
+EVT0283,2026-01-23,PRD020,Sample library,launch,90.2,41948.52
+EVT0284,2026-03-15,PRD042,Sample library,sample spike,47.4,41633.37
+EVT0285,2026-01-01,PRD002,Sales rep,sales enablement,91.4,27927.76
+EVT0286,2026-03-22,PRD013,Sample library,showroom feature,74.5,4662.26
+EVT0287,2026-01-19,PRD034,Sales rep,sales enablement,66.9,12080.34
+EVT0288,2026-04-21,PRD023,Trade showroom,sample spike,86.6,9579.72
+EVT0289,2026-01-08,PRD010,Sample library,showroom feature,68.2,14395.06
+EVT0290,2026-04-01,PRD042,Trade showroom,sales enablement,98,3056.08
+EVT0291,2026-04-10,PRD046,Sample library,launch,69.6,34522.78
+EVT0292,2026-02-03,PRD002,Sales rep,collection story,63.5,19479.83
+EVT0293,2026-03-31,PRD015,Digital catalog,launch,70.2,22719.34
+EVT0294,2026-04-22,PRD045,Trade showroom,stockout risk,79.5,18642.27
+EVT0295,2026-03-18,PRD017,Sales rep,collection story,27.5,37892.88
+EVT0296,2026-04-08,PRD038,Sample library,collection story,73.1,34276.13
+EVT0297,2026-04-04,PRD007,Trade showroom,stockout risk,98,16955.81
+EVT0298,2026-03-29,PRD046,Sample library,sample spike,92.8,13330.35
+EVT0299,2026-04-09,PRD009,Sales rep,launch,87.6,40639.38
+EVT0300,2026-03-31,PRD014,Sample library,collection story,89.0,22575.98
+EVT0301,2026-04-13,PRD032,Trade showroom,collection story,69.3,8261.26
+EVT0302,2026-03-02,PRD001,Sales rep,collection story,51.7,5525.9
+EVT0303,2026-01-09,PRD032,Sales rep,showroom feature,98.9,34653.41
+EVT0304,2026-03-22,PRD028,Sales rep,launch,84.8,4079.61
+EVT0305,2026-04-14,PRD040,Sales rep,sales enablement,72.5,4842.0
+EVT0306,2026-03-28,PRD034,Trade showroom,launch,45.9,23061.03
+EVT0307,2026-02-19,PRD009,Digital catalog,stockout risk,98,7754.25
+EVT0308,2026-03-10,PRD014,Sample library,showroom feature,62.9,7882.61
+EVT0309,2026-01-18,PRD008,Sample library,showroom feature,40.1,10963.38
+EVT0310,2026-04-28,PRD020,Sample library,launch,68.4,16234.97
+EVT0311,2026-02-02,PRD042,Trade showroom,launch,69.8,41414.23
+EVT0312,2026-01-27,PRD031,Trade showroom,launch,100,19384.5
+EVT0313,2026-01-14,PRD018,Trade showroom,launch,79.8,4099.69
+EVT0314,2026-04-29,PRD024,Sales rep,stockout risk,98,41370.38
+EVT0315,2026-02-16,PRD011,Trade showroom,sample spike,90.5,12771.23
+EVT0316,2026-03-24,PRD006,Sample library,stockout risk,52.5,10014.52
+EVT0317,2026-04-30,PRD011,Digital catalog,launch,86.9,12528.3
+EVT0318,2026-01-31,PRD020,Trade showroom,showroom feature,50.2,18868.1
+EVT0319,2026-01-19,PRD032,Sales rep,sample spike,78.7,40900.34
+EVT0320,2026-01-09,PRD006,Sales rep,sample spike,64.2,18693.78
+EVT0321,2026-04-07,PRD013,Digital catalog,collection story,59.5,11512.95
+EVT0322,2026-01-18,PRD022,Sample library,launch,100,8497.63
+EVT0323,2026-01-18,PRD033,Trade showroom,sales enablement,76.1,13760.85
+EVT0324,2026-01-08,PRD002,Sales rep,stockout risk,69.2,39396.22
+EVT0325,2026-04-22,PRD027,Trade showroom,showroom feature,55.4,16066.92
+EVT0326,2026-01-24,PRD014,Sales rep,showroom feature,40.4,17737.89
+EVT0327,2026-04-21,PRD009,Sample library,launch,67.7,14098.08
+EVT0328,2026-02-19,PRD005,Digital catalog,sample spike,79.3,30113.94
+EVT0329,2026-01-31,PRD036,Digital catalog,launch,89.2,6597.74
+EVT0330,2026-04-16,PRD036,Digital catalog,launch,100,25756.32
+EVT0331,2026-02-03,PRD008,Sample library,collection story,92.4,35375.71
+EVT0332,2026-03-05,PRD024,Trade showroom,collection story,80.5,32134.97
+EVT0333,2026-01-02,PRD048,Sample library,collection story,69.5,41789.0
+EVT0334,2026-02-27,PRD037,Sample library,sales enablement,69.8,18349.72
+EVT0335,2026-02-12,PRD001,Sample library,showroom feature,54.0,21283.76
+EVT0336,2026-02-05,PRD009,Trade showroom,stockout risk,71.1,40467.52
+EVT0337,2026-04-26,PRD003,Sample library,stockout risk,53.5,11113.51
+EVT0338,2026-03-30,PRD039,Sales rep,sample spike,82.1,15797.75
+EVT0339,2026-04-10,PRD040,Digital catalog,collection story,64.4,8868.62
+EVT0340,2026-01-13,PRD022,Sales rep,sales enablement,81.8,33269.26
+EVT0341,2026-01-31,PRD002,Trade showroom,sample spike,56.4,21038.46
+EVT0342,2026-03-23,PRD033,Digital catalog,sales enablement,50.9,29086.22
+EVT0343,2026-01-30,PRD021,Trade showroom,launch,100,30042.5
+EVT0344,2026-04-18,PRD037,Sample library,showroom feature,79.0,11590.06
+EVT0345,2026-03-10,PRD020,Trade showroom,sample spike,62.8,5014.49
+EVT0346,2026-03-31,PRD002,Sample library,collection story,59.3,23205.8
+EVT0347,2026-01-19,PRD001,Digital catalog,showroom feature,62.4,33579.35
+EVT0348,2026-04-18,PRD022,Sample library,collection story,77.1,13700.65
+EVT0349,2026-02-16,PRD012,Sample library,sales enablement,81.3,8066.55
+EVT0350,2026-01-24,PRD009,Digital catalog,sample spike,60.9,19905.5
+EVT0351,2026-03-12,PRD033,Trade showroom,collection story,84.1,37925.32
+EVT0352,2026-03-22,PRD037,Sales rep,sample spike,55.1,9996.85
+EVT0353,2026-04-21,PRD011,Sales rep,stockout risk,86.2,9994.61
+EVT0354,2026-01-10,PRD038,Sample library,sample spike,69.8,17632.18
+EVT0355,2026-04-03,PRD047,Sample library,launch,55.9,23334.93
+EVT0356,2026-01-31,PRD047,Digital catalog,sample spike,85.1,33806.55
+EVT0357,2026-02-05,PRD010,Sample library,sales enablement,52.0,3386.62
+EVT0358,2026-04-23,PRD002,Trade showroom,stockout risk,83.1,25209.63
+EVT0359,2026-02-08,PRD013,Trade showroom,sample spike,55.2,2991.64
+EVT0360,2026-04-13,PRD024,Sample library,launch,75.4,13860.23
+EVT0361,2026-01-14,PRD011,Sales rep,showroom feature,98.7,14436.83
+EVT0362,2026-01-04,PRD022,Sample library,stockout risk,83.7,31606.02
+EVT0363,2026-01-15,PRD005,Trade showroom,showroom feature,96.3,14661.13
+EVT0364,2026-03-07,PRD025,Digital catalog,stockout risk,54.0,6362.07
+EVT0365,2026-01-23,PRD035,Sales rep,sales enablement,55.0,10060.23
+EVT0366,2026-04-04,PRD013,Digital catalog,launch,41.9,19666.32
+EVT0367,2026-03-23,PRD038,Trade showroom,sales enablement,65.9,31757.69
+EVT0368,2026-02-16,PRD014,Trade showroom,launch,100,21790.04
+EVT0369,2026-03-01,PRD008,Sample library,sample spike,81.4,31891.15
+EVT0370,2026-02-21,PRD006,Digital catalog,collection story,71.9,36886.95
+EVT0371,2026-04-02,PRD027,Digital catalog,stockout risk,41.4,6990.7
+EVT0372,2026-01-02,PRD031,Sample library,sales enablement,56.1,13030.74
+EVT0373,2026-03-06,PRD031,Sales rep,stockout risk,96.4,10220.04
+EVT0374,2026-03-31,PRD026,Sample library,showroom feature,43.3,5890.79
+EVT0375,2026-01-03,PRD013,Digital catalog,collection story,37.1,12111.25
+EVT0376,2026-01-02,PRD017,Trade showroom,showroom feature,64.2,32045.94
+EVT0377,2026-02-26,PRD032,Sales rep,stockout risk,97.5,6777.97
+EVT0378,2026-04-16,PRD047,Digital catalog,sample spike,64.2,8807.32
+EVT0379,2026-01-05,PRD019,Sales rep,stockout risk,78.0,22239.56
+EVT0380,2026-01-04,PRD038,Trade showroom,showroom feature,72.4,31533.1
+EVT0381,2026-02-12,PRD008,Digital catalog,showroom feature,94.7,37468.59
+EVT0382,2026-02-05,PRD006,Sales rep,collection story,69.8,9167.04
+EVT0383,2026-03-09,PRD019,Trade showroom,showroom feature,100,7973.49
+EVT0384,2026-03-19,PRD008,Trade showroom,showroom feature,72.6,23528.36
+EVT0385,2026-04-19,PRD044,Sample library,sales enablement,84.0,23570.02
+EVT0386,2026-04-28,PRD038,Sales rep,collection story,61.4,10698.73
+EVT0387,2026-01-06,PRD031,Trade showroom,collection story,90.9,34724.6
+EVT0388,2026-01-22,PRD005,Digital catalog,showroom feature,86.7,12371.41
+EVT0389,2026-04-18,PRD040,Trade showroom,sales enablement,73.9,4424.44
+EVT0390,2026-01-07,PRD043,Digital catalog,launch,73.9,38013.03
+EVT0391,2026-04-05,PRD040,Digital catalog,stockout risk,97.0,37096.86
+EVT0392,2026-04-11,PRD013,Sales rep,stockout risk,78.9,41580.98
+EVT0393,2026-03-27,PRD034,Trade showroom,stockout risk,98,8319.73
+EVT0394,2026-03-09,PRD008,Trade showroom,sales enablement,81.5,38180.96
+EVT0395,2026-02-25,PRD021,Sample library,stockout risk,66.3,32674.6
+EVT0396,2026-02-13,PRD039,Trade showroom,launch,71.5,5813.46
+EVT0397,2026-03-19,PRD028,Sample library,collection story,30.5,10833.55
+EVT0398,2026-03-19,PRD001,Sample library,collection story,68.6,3705.57
+EVT0399,2026-01-10,PRD001,Digital catalog,sales enablement,48.4,32565.69
+EVT0400,2026-01-22,PRD025,Trade showroom,showroom feature,77.5,26419.31
+EVT0401,2026-03-03,PRD034,Sample library,showroom feature,89.5,20561.45
+EVT0402,2026-04-14,PRD017,Sample library,sales enablement,79.3,19668.5
+EVT0403,2026-02-03,PRD003,Sales rep,sales enablement,25.2,39748.61
+EVT0404,2026-04-19,PRD027,Sample library,sales enablement,98,13928.11
+EVT0405,2026-04-21,PRD030,Sample library,collection story,54.4,25391.27
+EVT0406,2026-01-30,PRD037,Digital catalog,collection story,84.3,33365.59
+EVT0407,2026-03-04,PRD006,Digital catalog,sample spike,69.0,28317.45
+EVT0408,2026-01-02,PRD002,Trade showroom,stockout risk,90.2,5292.48
+EVT0409,2026-02-02,PRD007,Sales rep,showroom feature,82.0,12415.83
+EVT0410,2026-03-04,PRD020,Sales rep,launch,79.7,27419.38
+EVT0411,2026-03-15,PRD036,Digital catalog,collection story,82.0,2886.83
+EVT0412,2026-03-07,PRD004,Sample library,stockout risk,57.7,16518.6
+EVT0413,2026-02-18,PRD039,Sample library,sales enablement,70.4,20113.11
+EVT0414,2026-03-15,PRD041,Digital catalog,showroom feature,82.5,35609.16
+EVT0415,2026-01-09,PRD005,Digital catalog,launch,85.5,6699.99
+EVT0416,2026-02-19,PRD026,Trade showroom,sample spike,78.8,35500.0
+EVT0417,2026-04-15,PRD042,Sales rep,sample spike,65.7,39228.53
+EVT0418,2026-01-23,PRD023,Sales rep,stockout risk,72.2,37304.85
+EVT0419,2026-01-15,PRD023,Sample library,collection story,54.4,27146.05
+EVT0420,2026-01-02,PRD004,Sample library,stockout risk,31.1,7887.35

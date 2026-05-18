@@ -1,0 +1,5 @@
+system,incident_count,open_count,high_open_count,affected_rows_open,oldest_open_days
+Postgres commerce,45,21,5,2030,24
+Power BI semantic model,36,22,1,1585,28
+SQL Server ERP,44,21,3,1966,28
+Snowflake mart,35,19,2,2162,26

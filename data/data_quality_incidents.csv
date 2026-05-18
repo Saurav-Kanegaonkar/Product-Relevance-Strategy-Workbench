@@ -1,0 +1,161 @@
+incident_id,opened_date,product_id,system,field,severity,status,days_open,affected_rows
+DQ0001,2026-03-04,PRD022,SQL Server ERP,touchpoint,Medium,Open,4,49
+DQ0002,2026-03-22,PRD021,SQL Server ERP,region,Low,Resolved,2,53
+DQ0003,2026-04-17,PRD032,Power BI semantic model,touchpoint,Medium,In review,16,75
+DQ0004,2026-04-27,PRD037,Postgres commerce,brand,High,Resolved,13,125
+DQ0005,2026-04-23,PRD028,Snowflake mart,brand,Low,In review,2,28
+DQ0006,2026-01-01,PRD006,SQL Server ERP,brand,Low,Resolved,6,138
+DQ0007,2026-01-29,PRD010,Postgres commerce,touchpoint,Low,In review,1,55
+DQ0008,2026-02-20,PRD037,SQL Server ERP,inventory_status,Medium,Resolved,16,69
+DQ0009,2026-01-14,PRD046,Postgres commerce,brand,Low,Open,12,123
+DQ0010,2026-03-22,PRD042,Snowflake mart,region,High,In review,5,355
+DQ0011,2026-02-03,PRD030,Power BI semantic model,category,Medium,Resolved,17,107
+DQ0012,2026-02-05,PRD025,Power BI semantic model,brand,High,Resolved,12,97
+DQ0013,2026-02-05,PRD047,Power BI semantic model,brand,Medium,Open,5,100
+DQ0014,2026-01-31,PRD046,Postgres commerce,inventory_status,Medium,In review,24,54
+DQ0015,2026-01-12,PRD030,SQL Server ERP,inventory_status,Medium,Resolved,1,83
+DQ0016,2026-04-11,PRD039,Power BI semantic model,category,High,Resolved,19,361
+DQ0017,2026-01-20,PRD033,Snowflake mart,inventory_status,Medium,In review,12,128
+DQ0018,2026-01-15,PRD002,SQL Server ERP,touchpoint,Low,Resolved,10,44
+DQ0019,2026-01-07,PRD033,Postgres commerce,region,Medium,Resolved,10,44
+DQ0020,2026-02-18,PRD002,Snowflake mart,touchpoint,Medium,Resolved,1,59
+DQ0021,2026-01-22,PRD039,SQL Server ERP,category,Low,Resolved,5,26
+DQ0022,2026-04-10,PRD006,Postgres commerce,inventory_status,Low,Resolved,1,101
+DQ0023,2026-03-27,PRD027,Snowflake mart,brand,Medium,Resolved,17,24
+DQ0024,2026-02-26,PRD013,SQL Server ERP,category,High,Resolved,26,380
+DQ0025,2026-01-19,PRD017,Postgres commerce,brand,Medium,Resolved,28,49
+DQ0026,2026-03-22,PRD002,Postgres commerce,category,Low,In review,4,106
+DQ0027,2026-04-22,PRD012,Postgres commerce,revenue,High,Open,18,412
+DQ0028,2026-04-01,PRD026,Snowflake mart,region,High,Open,26,252
+DQ0029,2026-01-06,PRD015,SQL Server ERP,region,High,Resolved,4,39
+DQ0030,2026-04-21,PRD045,Postgres commerce,category,High,In review,23,328
+DQ0031,2026-04-18,PRD044,Power BI semantic model,revenue,Medium,In review,16,132
+DQ0032,2026-04-07,PRD008,Postgres commerce,revenue,High,Open,22,90
+DQ0033,2026-02-22,PRD029,Power BI semantic model,brand,Low,Open,8,29
+DQ0034,2026-02-02,PRD038,Postgres commerce,region,High,In review,11,103
+DQ0035,2026-03-17,PRD036,Snowflake mart,touchpoint,Low,Resolved,5,36
+DQ0036,2026-03-12,PRD034,SQL Server ERP,revenue,Medium,Open,21,14
+DQ0037,2026-02-06,PRD042,Power BI semantic model,brand,Low,Resolved,10,33
+DQ0038,2026-04-15,PRD044,Snowflake mart,region,Medium,Open,7,48
+DQ0039,2026-03-27,PRD033,Snowflake mart,inventory_status,Medium,Resolved,21,38
+DQ0040,2026-01-09,PRD003,Postgres commerce,region,Low,In review,11,78
+DQ0041,2026-03-01,PRD006,Power BI semantic model,category,Low,Resolved,6,8
+DQ0042,2026-01-02,PRD015,Snowflake mart,brand,Low,Open,3,99
+DQ0043,2026-02-18,PRD017,Postgres commerce,touchpoint,Low,Resolved,10,27
+DQ0044,2026-01-16,PRD010,Power BI semantic model,revenue,Medium,Open,26,17
+DQ0045,2026-02-19,PRD003,Power BI semantic model,category,Medium,In review,7,54
+DQ0046,2026-04-04,PRD029,Power BI semantic model,brand,High,Resolved,7,191
+DQ0047,2026-03-11,PRD046,Snowflake mart,revenue,Medium,Resolved,21,82
+DQ0048,2026-04-05,PRD002,Power BI semantic model,brand,High,In review,5,146
+DQ0049,2026-04-15,PRD010,SQL Server ERP,revenue,Medium,Resolved,12,43
+DQ0050,2026-02-12,PRD010,Postgres commerce,category,High,Resolved,3,70
+DQ0051,2026-04-26,PRD035,SQL Server ERP,revenue,Medium,Open,20,44
+DQ0052,2026-04-16,PRD040,Postgres commerce,touchpoint,High,In review,13,150
+DQ0053,2026-03-05,PRD020,Snowflake mart,region,Low,Resolved,9,78
+DQ0054,2026-03-09,PRD031,Postgres commerce,brand,Low,Resolved,10,40
+DQ0055,2026-01-11,PRD023,SQL Server ERP,touchpoint,Medium,Resolved,25,85
+DQ0056,2026-01-26,PRD011,Postgres commerce,inventory_status,High,Resolved,25,260
+DQ0057,2026-04-16,PRD038,Power BI semantic model,inventory_status,Low,Resolved,12,113
+DQ0058,2026-02-02,PRD009,Postgres commerce,category,Medium,In review,2,31
+DQ0059,2026-02-04,PRD039,Power BI semantic model,inventory_status,Low,Resolved,1,128
+DQ0060,2026-02-03,PRD021,SQL Server ERP,region,Medium,Resolved,10,133
+DQ0061,2026-01-31,PRD006,Postgres commerce,inventory_status,Medium,Resolved,6,35
+DQ0062,2026-03-14,PRD023,Power BI semantic model,touchpoint,Low,Open,2,5
+DQ0063,2026-03-09,PRD037,Postgres commerce,touchpoint,Low,In review,2,61
+DQ0064,2026-04-26,PRD035,SQL Server ERP,brand,Medium,Open,12,69
+DQ0065,2026-01-04,PRD001,Postgres commerce,category,Medium,Resolved,5,61
+DQ0066,2026-02-22,PRD011,SQL Server ERP,inventory_status,High,Open,11,265
+DQ0067,2026-04-22,PRD005,SQL Server ERP,revenue,Medium,Resolved,26,39
+DQ0068,2026-03-10,PRD042,Power BI semantic model,touchpoint,High,Resolved,7,379
+DQ0069,2026-04-04,PRD044,SQL Server ERP,brand,Low,Resolved,4,124
+DQ0070,2026-02-06,PRD021,Snowflake mart,revenue,Low,Resolved,8,65
+DQ0071,2026-03-15,PRD032,Postgres commerce,inventory_status,Medium,In review,12,26
+DQ0072,2026-03-24,PRD039,SQL Server ERP,touchpoint,Low,In review,8,136
+DQ0073,2026-03-16,PRD035,Snowflake mart,category,Medium,In review,7,83
+DQ0074,2026-03-02,PRD005,Power BI semantic model,inventory_status,Medium,Open,6,28
+DQ0075,2026-02-16,PRD017,SQL Server ERP,brand,High,In review,4,65
+DQ0076,2026-04-22,PRD022,Power BI semantic model,category,Medium,In review,25,120
+DQ0077,2026-01-14,PRD024,Power BI semantic model,revenue,Low,In review,5,140
+DQ0078,2026-03-03,PRD015,SQL Server ERP,revenue,High,Resolved,7,402
+DQ0079,2026-04-10,PRD023,Postgres commerce,brand,Medium,In review,20,39
+DQ0080,2026-01-31,PRD048,Postgres commerce,region,Medium,Resolved,20,126
+DQ0081,2026-01-15,PRD024,Postgres commerce,category,High,Resolved,11,334
+DQ0082,2026-02-14,PRD034,SQL Server ERP,revenue,Low,Resolved,3,77
+DQ0083,2026-02-04,PRD031,Postgres commerce,region,High,Resolved,8,158
+DQ0084,2026-04-25,PRD014,Postgres commerce,region,Low,Open,4,94
+DQ0085,2026-01-06,PRD023,SQL Server ERP,brand,Medium,Resolved,16,5
+DQ0086,2026-01-18,PRD041,Snowflake mart,category,Low,Resolved,4,111
+DQ0087,2026-01-12,PRD013,Power BI semantic model,brand,Low,Open,8,107
+DQ0088,2026-01-12,PRD027,SQL Server ERP,inventory_status,High,Resolved,2,24
+DQ0089,2026-01-15,PRD004,Snowflake mart,inventory_status,Medium,Open,24,63
+DQ0090,2026-01-17,PRD047,Power BI semantic model,inventory_status,Low,Open,7,117
+DQ0091,2026-02-17,PRD040,Snowflake mart,brand,Medium,Open,7,78
+DQ0092,2026-02-23,PRD012,SQL Server ERP,region,Medium,Open,9,87
+DQ0093,2026-03-05,PRD008,SQL Server ERP,touchpoint,Low,In review,10,23
+DQ0094,2026-01-22,PRD005,Postgres commerce,category,Low,In review,1,25
+DQ0095,2026-02-10,PRD040,SQL Server ERP,inventory_status,High,Resolved,3,52
+DQ0096,2026-01-13,PRD022,Power BI semantic model,region,Low,In review,7,13
+DQ0097,2026-02-28,PRD045,Power BI semantic model,brand,Low,Resolved,10,121
+DQ0098,2026-04-18,PRD029,Power BI semantic model,inventory_status,Low,Open,7,28
+DQ0099,2026-03-30,PRD037,Snowflake mart,revenue,Low,Resolved,7,115
+DQ0100,2026-01-20,PRD028,Postgres commerce,inventory_status,Medium,Resolved,2,17
+DQ0101,2026-04-06,PRD017,Power BI semantic model,touchpoint,Medium,In review,19,120
+DQ0102,2026-01-30,PRD024,Postgres commerce,brand,Low,Open,8,48
+DQ0103,2026-04-22,PRD003,SQL Server ERP,region,Low,Open,2,56
+DQ0104,2026-03-22,PRD008,Postgres commerce,category,Low,Resolved,3,65
+DQ0105,2026-03-19,PRD006,Postgres commerce,region,Low,Open,4,58
+DQ0106,2026-02-18,PRD041,Snowflake mart,revenue,Low,Resolved,1,127
+DQ0107,2026-03-13,PRD026,Postgres commerce,category,Medium,In review,3,3
+DQ0108,2026-04-30,PRD036,Postgres commerce,revenue,Medium,In review,15,66
+DQ0109,2026-04-02,PRD001,SQL Server ERP,region,Medium,Open,5,15
+DQ0110,2026-02-08,PRD036,Power BI semantic model,region,Low,Resolved,1,126
+DQ0111,2026-03-20,PRD009,SQL Server ERP,inventory_status,Medium,In review,28,60
+DQ0112,2026-03-11,PRD034,SQL Server ERP,touchpoint,Low,Resolved,9,19
+DQ0113,2026-04-02,PRD005,Snowflake mart,revenue,Medium,Resolved,3,108
+DQ0114,2026-02-14,PRD035,Snowflake mart,category,Low,In review,11,139
+DQ0115,2026-04-15,PRD025,SQL Server ERP,category,High,Resolved,14,235
+DQ0116,2026-04-29,PRD019,Snowflake mart,inventory_status,Medium,Open,22,108
+DQ0117,2026-03-25,PRD005,Snowflake mart,brand,Medium,Open,2,115
+DQ0118,2026-03-01,PRD044,Snowflake mart,brand,Low,In review,7,111
+DQ0119,2026-03-25,PRD036,Power BI semantic model,revenue,Low,In review,6,13
+DQ0120,2026-04-16,PRD005,SQL Server ERP,region,Low,Open,4,89
+DQ0121,2026-02-15,PRD020,SQL Server ERP,category,Low,Resolved,9,22
+DQ0122,2026-03-20,PRD022,Power BI semantic model,category,Medium,In review,8,40
+DQ0123,2026-03-12,PRD010,SQL Server ERP,inventory_status,Medium,In review,3,87
+DQ0124,2026-03-21,PRD043,Snowflake mart,region,Low,In review,8,39
+DQ0125,2026-02-13,PRD043,Power BI semantic model,touchpoint,Low,Resolved,7,53
+DQ0126,2026-03-18,PRD018,Power BI semantic model,inventory_status,Medium,In review,28,55
+DQ0127,2026-04-27,PRD027,Postgres commerce,revenue,Low,Resolved,10,18
+DQ0128,2026-03-28,PRD017,SQL Server ERP,region,Low,In review,9,132
+DQ0129,2026-04-03,PRD035,SQL Server ERP,brand,High,Resolved,6,22
+DQ0130,2026-02-03,PRD044,Postgres commerce,revenue,Low,Resolved,10,66
+DQ0131,2026-04-24,PRD015,Postgres commerce,revenue,Low,Resolved,7,122
+DQ0132,2026-02-27,PRD004,Power BI semantic model,region,Medium,Open,27,119
+DQ0133,2026-03-14,PRD001,Snowflake mart,category,Low,Resolved,9,119
+DQ0134,2026-01-20,PRD030,Snowflake mart,inventory_status,Low,In review,5,138
+DQ0135,2026-04-11,PRD048,Snowflake mart,inventory_status,Low,Resolved,4,57
+DQ0136,2026-02-02,PRD028,Postgres commerce,category,Medium,Resolved,25,59
+DQ0137,2026-01-05,PRD044,Snowflake mart,touchpoint,Low,Resolved,9,79
+DQ0138,2026-03-28,PRD039,SQL Server ERP,region,Medium,In review,24,84
+DQ0139,2026-04-11,PRD015,Snowflake mart,inventory_status,Low,In review,6,44
+DQ0140,2026-04-08,PRD047,SQL Server ERP,touchpoint,High,Open,25,347
+DQ0141,2026-01-17,PRD027,Postgres commerce,touchpoint,Low,Resolved,11,45
+DQ0142,2026-02-17,PRD003,Snowflake mart,touchpoint,Low,Open,2,133
+DQ0143,2026-01-01,PRD045,Postgres commerce,revenue,Medium,Resolved,18,47
+DQ0144,2026-03-07,PRD009,Snowflake mart,touchpoint,Low,In review,3,81
+DQ0145,2026-02-07,PRD039,Postgres commerce,revenue,Low,Resolved,3,12
+DQ0146,2026-02-21,PRD004,Power BI semantic model,revenue,Medium,Resolved,23,109
+DQ0147,2026-03-16,PRD022,Postgres commerce,region,Low,Resolved,12,95
+DQ0148,2026-03-05,PRD032,Snowflake mart,inventory_status,Medium,In review,16,120
+DQ0149,2026-03-15,PRD047,SQL Server ERP,touchpoint,Medium,Resolved,11,140
+DQ0150,2026-02-08,PRD048,Snowflake mart,region,Medium,Resolved,19,134
+DQ0151,2026-02-16,PRD036,Snowflake mart,revenue,Medium,Resolved,18,115
+DQ0152,2026-04-02,PRD027,SQL Server ERP,inventory_status,Medium,Open,24,94
+DQ0153,2026-02-19,PRD040,Power BI semantic model,brand,Low,In review,9,46
+DQ0154,2026-02-15,PRD006,Postgres commerce,inventory_status,Low,Resolved,6,129
+DQ0155,2026-03-04,PRD039,SQL Server ERP,brand,Medium,In review,1,82
+DQ0156,2026-01-13,PRD005,Power BI semantic model,touchpoint,Medium,Resolved,17,113
+DQ0157,2026-01-11,PRD037,SQL Server ERP,touchpoint,Low,In review,4,93
+DQ0158,2026-04-25,PRD018,Postgres commerce,region,Medium,Open,22,80
+DQ0159,2026-01-16,PRD047,SQL Server ERP,revenue,Medium,In review,1,75
+DQ0160,2026-04-19,PRD037,Power BI semantic model,brand,Medium,In review,15,81
